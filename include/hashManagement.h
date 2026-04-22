@@ -12,7 +12,7 @@
 
 uint64_t hashing(char *word);
 void addHistogram(int *histogram, int size, uint64_t hash);
-void printHistogram(int *histogram, int size); // console print
+void printHistogram(int *histogram, int size);
 
 
 #endif
