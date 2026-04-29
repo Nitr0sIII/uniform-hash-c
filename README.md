@@ -197,7 +197,7 @@ Range   : ~328 words
 Average : ~3,270 words/cell
 ```
 
-→ Variance: **< 10%** ✅
+→ Variance: **~ 10%** ✅
 
 **Test with 8 buckets** (~327,000 words):
 
@@ -434,7 +434,7 @@ Maximum : 3 404 mots (Case [27])
 Moyenne : ~3 270 mots/case
 ```
 
-→ Variance : **< 10%** ✅
+→ Variance : **~ 10%** ✅
 
 **Test avec 8 cases** (~327 000 mots) :
 
