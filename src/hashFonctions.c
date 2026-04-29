@@ -9,7 +9,10 @@ uint64_t hashing(char *word) {
 
   while (*word != '\0') {
     hash += (uint64_t)(*word);
-    hash *= MULTIPLY_VALUE;
+    hash += ADD_EULER_VALUE;
+    hash *= MULTIPLY_FIBONACCI_VALUE;
+    hash += ADD_PI_VALUE;
+    hash *= MULTIPLY_SQRT_2_VALUE;
     hash = (hash << 21) | (hash >> 43);
 
     word++;
